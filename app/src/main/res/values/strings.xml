@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Data Penonton</string>
+    <string name="entry_penonton">Tambah Penonton</string>
+    <string name="deskripsi_no_item">Tidak ada data Penonton. Tap + untuk menambah data</string>
+
+    <!-- Form Labels -->
+    <string name="nama">Nama Penonton*</string>
+    <string name="jenis_kelamin">Jenis Kelamin*</string>
+    <string name="section">Section*</string>
+    <string name="posisi">Posisi*</string>
+
+    <!-- Detail Labels -->
+    <string name="nama1">Nama Penonton  :</string>
+    <string name="jenis_kelamin1">Jenis Kelamin :</string>
+    <string name="section1">Section :</string>
+    <string name="posisi1">Posisi :</string>
+
+    <!-- Buttons & Actions -->
+    <string name="required_field">* required fields</string>
+    <string name="btn_submit">Submit</string>
+    <string name="detail_penonton">Detail Penonton</string>
+    <string name="edit_penonton">Edit Penonton</string>
+    <string name="back">Back</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="delete">Hapus</string>
+    <string name="update">Edit</string>
+    <string name="attention">Perhatian</string>
+    <string name="tanya">Apakah anda yakin menghapus data ini?</string>
+
+    <!-- Dropdown Options - Jenis Kelamin -->
+    <string name="laki_laki">Laki-laki</string>
+    <string name="perempuan">Perempuan</string>
+
+    <!-- Dropdown Options - Section -->
+    <string name="utara">Utara</string>
+    <string name="selatan">Selatan</string>
+    <string name="barat">Barat</string>
+    <string name="timur">Timur</string>
+
+    <!-- Dropdown Options - Posisi -->
+    <string name="depan">Depan</string>
+    <string name="belakang">Belakang</string>
+
+    <!-- Placeholder -->
+    <string name="pilih_jenis_kelamin">Pilih Jenis Kelamin</string>
+    <string name="pilih_section">Pilih Section</string>
+    <string name="pilih_posisi">Pilih Posisi</string>
+
+    <!-- Tambahan untuk Splash Screen -->
+    <string name="judul_splash">Aplikasi Data Penonton Pertandingan</string>
+    <string name="nama_mahasiswa">Salmaa Rifhani Rayyan</string>
+    <string name="nim_mahasiswa">20230140082</string>
+    <string name="btn_masuk">Masuk</string>
+</resources>
